@@ -1,6 +1,6 @@
 {
  "generatedFrom": "ZadALQulub",
- "sourceCommit": "1ffe20a",
+ "sourceCommit": "2dfa45c",
  "sections": [
   {
    "key": "azkar",
@@ -66,7 +66,10 @@
     "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q112.opus"
    ],
    "sameTextAs": [
-    "azkar_26"
+    "azkar_26",
+    "ruqyah_5",
+    "ruqyah_26",
+    "ruqyah_46"
    ]
   },
   {
@@ -84,7 +87,10 @@
     "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q113.opus"
    ],
    "sameTextAs": [
-    "azkar_27"
+    "azkar_27",
+    "ruqyah_6",
+    "ruqyah_27",
+    "ruqyah_47"
    ]
   },
   {
@@ -144,15 +150,17 @@
    "group": "sabah",
    "groupTitleAr": "أذكار الصباح",
    "groupTitleEs": "Azkar de la Mañana",
-   "text": "اللَّهُمَّ أَنْتَ رَبِّي لَا إِلَهَ إِلَّا أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ، وَأَبُوءُ بِذَنْبِي فَاغْفِرْ لِي فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ.",
-   "latin": "Allāhumma anta Rabbī lā ilāha illā ant, khalaqtanī wa anā ʿabduk, wa anā ʿalā ʿahdika wa waʿdika mas-taṭaʿtu, aʿūdhu bika min sharri mā ṣanaʿtu, abūʾu laka bi-niʿmatika ʿalayya, wa abūʾu bi-dhanbī faghfir lī fa-innahū lā yaghfirudh-dhunūba illā ant.",
-   "es": "¡Oh Allah! Tú eres mi Señor, no hay más divinidad que Tú. Me creaste y yo soy Tu siervo, y mantengo Tu pacto y Tu promesa en la medida de mis posibilidades. Me refugio en Ti del mal que he cometido. Reconozco ante Ti Tus favores sobre mí y Te confieso mis pecados, así que perdóname, pues nadie perdona los pecados excepto Tú.",
+   "text": "اللَّهُمَّ أَنْتَ رَبِّي لَا إِلَهَ إِلَّا أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ، وَأَبُوءُ لَكَ بِذَنْبِي فَاغْفِرْ لِي، فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ",
+   "latin": "Allāhumma anta Rabbī lā ilāha illā ant, khalaqtanī wa anā ʿabduk, wa anā ʿalā ʿahdika wa waʿdika mā staṭaʿtu, aʿūdhu bika min sharri mā ṣanaʿtu, abūʾu laka bi-niʿmatika ʿalayya, wa abūʾu laka bi-dhanbī faghfir lī fa-innahū lā yaghfirudh-dhunūba illā ant.",
+   "es": "¡Oh, Allah! Tú eres mi Señor, no hay divinidad digna de adoración excepto Tú. Tú me has creado y yo soy Tu siervo. Me mantengo fiel a Tu pacto y a Tu promesa tanto como puedo.\n\nMe refugio en Ti del mal de lo que he hecho. Reconozco ante Ti Tus bendiciones sobre mí y reconozco mis pecados. Así que perdóname, pues nadie puede perdonar los pecados excepto Tú.",
    "ar": "",
    "currentAudio": [
     "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%207.opus"
    ],
    "sameTextAs": [
-    "azkar_31"
+    "azkar_31",
+    "adya_32",
+    "adya_149"
    ]
   },
   {
@@ -221,7 +229,8 @@
     "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2011.opus"
    ],
    "sameTextAs": [
-    "azkar_35"
+    "azkar_35",
+    "adya_15"
    ]
   },
   {
@@ -259,6 +268,7 @@
    ],
    "sameTextAs": [
     "azkar_37",
+    "azkar_61",
     "adya_54"
    ]
   },
@@ -496,7 +506,10 @@
     "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q112.opus"
    ],
    "sameTextAs": [
-    "azkar_2"
+    "azkar_2",
+    "ruqyah_5",
+    "ruqyah_26",
+    "ruqyah_46"
    ]
   },
   {
@@ -514,7 +527,10 @@
     "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q113.opus"
    ],
    "sameTextAs": [
-    "azkar_3"
+    "azkar_3",
+    "ruqyah_6",
+    "ruqyah_27",
+    "ruqyah_47"
    ]
   },
   {
@@ -574,15 +590,17 @@
    "group": "masaa",
    "groupTitleAr": "أذكار المساء",
    "groupTitleEs": "Azkar de la Tarde",
-   "text": "اللَّهُمَّ أَنْتَ رَبِّي لَا إِلَهَ إِلَّا أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ، وَأَبُوءُ بِذَنْبِي فَاغْفِرْ لِي فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ.",
-   "latin": "Allāhumma anta Rabbī lā ilāha illā ant, khalaqtanī wa anā ʿabduk, wa anā ʿalā ʿahdika wa waʿdika mas-taṭaʿtu, aʿūdhu bika min sharri mā ṣanaʿtu, abūʾu laka bi-niʿmatika ʿalayya, wa abūʾu bi-dhanbī faghfir lī fa-innahū lā yaghfirudh-dhunūba illā ant.",
-   "es": "¡Oh Allah! Tú eres mi Señor, no hay más divinidad que Tú. Me creaste y yo soy Tu siervo, y mantengo Tu pacto y Tu promesa en la medida de mis posibilidades. Me refugio en Ti del mal que he cometido. Reconozco ante Ti Tus favores sobre mí y Te confieso mis pecados, así que perdóname, pues nadie perdona los pecados excepto Tú.",
+   "text": "اللَّهُمَّ أَنْتَ رَبِّي لَا إِلَهَ إِلَّا أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ، وَأَبُوءُ لَكَ بِذَنْبِي فَاغْفِرْ لِي، فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ",
+   "latin": "Allāhumma anta Rabbī lā ilāha illā ant, khalaqtanī wa anā ʿabduk, wa anā ʿalā ʿahdika wa waʿdika mā staṭaʿtu, aʿūdhu bika min sharri mā ṣanaʿtu, abūʾu laka bi-niʿmatika ʿalayya, wa abūʾu laka bi-dhanbī faghfir lī fa-innahū lā yaghfirudh-dhunūba illā ant.",
+   "es": "¡Oh, Allah! Tú eres mi Señor, no hay divinidad digna de adoración excepto Tú. Tú me has creado y yo soy Tu siervo. Me mantengo fiel a Tu pacto y a Tu promesa tanto como puedo.\n\nMe refugio en Ti del mal de lo que he hecho. Reconozco ante Ti Tus bendiciones sobre mí y reconozco mis pecados. Así que perdóname, pues nadie puede perdonar los pecados excepto Tú.",
    "ar": "",
    "currentAudio": [
-    "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2031.opus"
+    "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%207.opus"
    ],
    "sameTextAs": [
-    "azkar_7"
+    "azkar_7",
+    "adya_32",
+    "adya_149"
    ]
   },
   {
@@ -648,10 +666,11 @@
    "es": "Allah me basta; no hay más divinidad que Él. En Él he depositado mi confianza y Él es el Señor del Trono Grandioso.",
    "ar": "",
    "currentAudio": [
-    "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2035.opus"
+    "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2011.opus"
    ],
    "sameTextAs": [
-    "azkar_11"
+    "azkar_11",
+    "adya_15"
    ]
   },
   {
@@ -685,10 +704,11 @@
    "es": "¡Oh Allah! Conocedor de lo oculto y de lo manifiesto, Creador de los cielos y de la tierra, Señor de todas las cosas y su Soberano. Testifico que no hay más divinidad que Tú. Me refugio en Ti del mal de mi alma, del mal de Shaitán y de su idolatría, y de cometer un mal contra mí mismo o infligírselo a un musulmán.",
    "ar": "",
    "currentAudio": [
-    "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2037.opus"
+    "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2013.opus"
    ],
    "sameTextAs": [
     "azkar_13",
+    "azkar_61",
     "adya_54"
    ]
   },
@@ -1078,7 +1098,10 @@
     "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2059.opus"
    ],
    "sameTextAs": [
-    "adya_113"
+    "adya_39",
+    "adya_107",
+    "adya_113",
+    "adya_257"
    ]
   },
   {
@@ -1104,14 +1127,18 @@
    "group": "nawm",
    "groupTitleAr": "أذكار النوم",
    "groupTitleEs": "Azkar antes de Dormir",
-   "text": "اللَّهُمَّ عَالِمَ الغَيْبِ وَالشَّهَادَةِ فَاطِرَ السَّمَوَاتِ وَالْأَرْضِ، رَبَّ كُلِّ شَيْءٍ وَمَلِيكَهُ، أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا أَنْتَ، أَعُوذُ بِكَ مِنْ شَرِّ نَفْسِي، وَمِنْ شَرِّ الشَّيْطَانِ وَشِرْكِهِ، وَأَنْ أَقْتَرِفَ عَلَى نَفْسِي سُوءاً، أَوْ أَجُرَّهُ إِلَى مُسْلِمٍ.",
-   "latin": "Allāhumma ʿālima al-ghaybi wash-shahādah, fāṭira as-samāwāti wal-arḍ, rabba kulli shayʾin wa-malīkah, ash-hadu an lā ilāha illā ant, aʿūdhu bika min sharri nafsī, wa-min sharri ash-shayṭāni wa-shirkih, wa-an aqtarifa ʿalā nafsī sūʾan aw ajurrahū ilā muslim.",
-   "es": "¡Oh Allah! Conocedor de lo oculto y de lo manifiesto, Creador de los cielos y de la tierra, Señor y Poseedor de todas las cosas. Testifico que no hay más divinidad que Tú. Me refugio en Ti del mal de mi propia alma, del mal de Shaitán y de su idolatría, y de cometer cualquier mal contra mí mismo o causárselo a otro musulmán.",
+   "text": "اللَّهُمَّ عَالِمَ الْغَيْبِ وَالشَّهَادَةِ فَاطِرَ السَّمَاوَاتِ وَالأَرْضِ، رَبَّ كُلِّ شَيْءٍ وَمَلِيكَهُ، أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا أَنْتَ، أَعُوذُ بِكَ مِنْ شَرِّ نَفْسِي، وَمِنْ شَرِّ الشَّيْطَانِ وَشِرْكِهِ، وَأَنْ أَقْتَرِفَ عَلَى نَفْسِي سُوءاً أَوْ أَجُرَّهُ إِلَى مُسْلِمٍ.",
+   "latin": "Allāhumma ʿālimal-ghaybi wash-shahādati fāṭiras-samāwāti wal-arḍ, Rabba kulli shayʾin wa malīkah, ash-hadu an lā ilāha illā ant, aʿūdhu bika min sharri nafsī, wa min sharrish-shayṭāni wa shirkihi, wa an aqtarifa ʿalā nafsī sūʾan aw ajurrahū ilā muslim.",
+   "es": "¡Oh Allah! Conocedor de lo oculto y de lo manifiesto, Creador de los cielos y de la tierra, Señor de todas las cosas y su Soberano. Testifico que no hay más divinidad que Tú. Me refugio en Ti del mal de mi alma, del mal de Shaitán y de su idolatría, y de cometer un mal contra mí mismo o infligírselo a un musulmán.",
    "ar": "",
    "currentAudio": [
-    "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2061.opus"
+    "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2013.opus"
    ],
-   "sameTextAs": []
+   "sameTextAs": [
+    "azkar_13",
+    "azkar_37",
+    "adya_54"
+   ]
   },
   {
    "id": "azkar_62",
@@ -1350,14 +1377,16 @@
    "group": "wudu",
    "groupTitleAr": "أَذْكَارُ الْوُضُوءِ",
    "groupTitleEs": "Azkar de las abluciones (Wudu)",
-   "text": "اللَّهُمَّ اجْعَلْنِي مِنَ التَّوَّابِينَ وَاجْعَلْنِي مِنَ الْمُتَطَهِّرِينَ.",
-   "latin": "Allāhumma ijʿalnī minat-tawwābīna wa ijʿalnī minal-mutaṭahhirīn.",
-   "es": "¡Oh Allah! Hazme de los que se arrepienten y hazme de los que se purifican.",
+   "text": "اللَّهُمَّ اجْعَلْنِي مِنَ التَّوَّابِينَ، وَاجْعَلْنِي مِنَ المُتَطَهِّرِينَ.",
+   "latin": "Allāhummaj-ʿalnī minat-tawwābīn, waj-ʿalnī minal-muṭahharīn.",
+   "es": "Oh Allah, hazme de los que se arrepienten con frecuencia y hazme de los purificados.",
    "ar": "",
    "currentAudio": [
-    "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2076.opus"
+    "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20163.opus"
    ],
-   "sameTextAs": []
+   "sameTextAs": [
+    "adya_163"
+   ]
   },
   {
    "id": "azkar_77",
@@ -1804,14 +1833,16 @@
    "group": "salat",
    "groupTitleAr": "أَذْكَارُ الصَّلَاةِ",
    "groupTitleEs": "Azkar de la oración",
-   "text": "اللَّهُمَّ لَكَ سَجَدْتُ وَبِكَ آمَنْتُ، وَلَكَ أَسْلَمْتُ، سَجَدَ وَجْهِيَ لِلَّذِي خَلَقَهُ، وَصَوَّرَهُ، وَشَقَّ سَمْعَهُ وَبَصَرَهُ، تَبَارَكَ اللَّهُ أَحْسَنُ الْخَالِقِينَ.",
-   "latin": "Allāhumma laka sajadtu wa bika āmantu, wa laka aslamtu, sajada wajhiya lilladhī khalaqahu, wa ṣawwarahu, wa shaqqa samʿahu wa baṣarahu, tabāraka Allāhu aḥsanu al-khāliqīn.",
-   "es": "¡Oh Allah! Ante Ti me he prosternado, en Ti he creído y a Ti me he sometido. Se ha prosternado mi rostro ante Aquel que lo creó, le dio forma y abrió su oído y su vista. Bendito sea Allah, el mejor de los creadores.",
+   "text": "اللَّهُمَّ لَكَ سَجَدْتُ، وَبِكَ آمَنْتُ، وَلَكَ أَسْلَمْتُ، سَجَدَ وَجْهِيَ لِلَّذِي خَلَقَهُ وَصَوَّرَهُ، وَشَقَّ سَمْعَهُ وَبَصَرَهُ، تَبَارَكَ اللَّهُ أَحْسَنُ الْخَالِقِينَ.",
+   "latin": "Allāhumma laka sajadtu, wa bika āmantu, wa laka aslamtu. Sajada wajhiya lilladhī khalaqahu wa ṣawwarahu, wa shaqqa samʿahu wa baṣarahu. Tabāraka Allāhu aḥsanu al-khāliqīn.",
+   "es": "¡Oh, Allah! Ante Ti me he postrado, en Ti he creído y a Ti me he sometido. Mi rostro se ha postrado ante Aquel que lo creó y le dio forma, y le concedió el oído y la vista. ¡Bendito sea Allah, el mejor de los creadores!",
    "ar": "",
    "currentAudio": [
-    "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20103.opus"
+    "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20129.opus"
    ],
-   "sameTextAs": []
+   "sameTextAs": [
+    "azkar_129"
+   ]
   },
   {
    "id": "azkar_104",
@@ -1845,7 +1876,9 @@
    "currentAudio": [
     "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20105.opus"
    ],
-   "sameTextAs": []
+   "sameTextAs": [
+    "adya_35"
+   ]
   },
   {
    "id": "azkar_106",
@@ -1921,14 +1954,16 @@
    "group": "salat",
    "groupTitleAr": "أَذْكَارُ الصَّلَاةِ",
    "groupTitleEs": "Azkar de la oración",
-   "text": "اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ، وَعَلَى آلِ مُحَمَّدٍ، كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ، وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ، اللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ.",
+   "text": "اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ، اللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ.",
    "latin": "Allāhumma ṣalli ʿalā Muḥammadin, wa ʿalā āli Muḥammad, kamā ṣallayta ʿalā Ibrāhīma, wa ʿalā āli Ibrāhīm, innaka ḥamīdun majīd. Allāhumma bārik ʿalā Muḥammadin wa ʿalā āli Muḥammad, kamā bārakta ʿalā Ibrāhīma wa ʿalā āli Ibrāhīm, innaka ḥamīdun majīd.",
    "es": "¡Oh Allah! Exalta a Muhammad y a la familia de Muhammad, como exaltaste a Ibrahim y a la familia de Ibrahim; ciertamente Tú eres Loable, Glorioso. ¡Oh Allah! Bendice a Muhammad y a la familia de Muhammad, como bendijiste a Ibrahim y a la familia de Ibrahim; ciertamente Tú eres Loable, Glorioso.",
    "ar": "",
    "currentAudio": [
-    "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20110.opus"
+    "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2060.opus"
    ],
-   "sameTextAs": []
+   "sameTextAs": [
+    "adya_60"
+   ]
   },
   {
    "id": "azkar_111",
@@ -1969,14 +2004,17 @@
    "group": "salat",
    "groupTitleAr": "أَذْكَارُ الصَّلَاةِ",
    "groupTitleEs": "Azkar de la oración",
-   "text": "اللَّهُمَّ إِنِّي ظَلَمْتُ نَفْسِي ظُلْماً كَثِيراً، وَلَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ، فَاغْفِرْ لِي مَغْفِرَةً مِنْ عِنْدِكَ وَارْحَمْنِي، إِنَّكَ أَنْتَ الْغَفُورُ الرَّحِيمُ.",
-   "latin": "Allāhumma innī ẓalamtu nafsī ẓulman kathīrā, wa lā yaghfiru adhdhunūba illā ant, faghfir lī maghfiratan min ʿindika warḥamnī, innaka anta al-ghafūru ar-raḥīm.",
-   "es": "¡Oh Allah! Ciertamente me he oprimido a mí mismo en gran manera y nadie perdona los pecados excepto Tú, concédeme pues un perdón de Tu parte y ten misericordia de mí, ciertamente Tú eres el Absolvedor, el Misericordioso.",
+   "text": "اللَّهُمَّ إِنِّي ظَلَمْتُ نَفْسِي ظُلْمًا كَثِيرًا، وَلَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ، فَاغْفِرْ لِي مَغْفِرَةً مِنْ عِنْدِكَ، وَارْحَمْنِي، إِنَّكَ أَنْتَ الغَفُورُ الرَّحِيمُ.",
+   "latin": "Allāhumma innī ẓalamtu nafsī ẓulman kathīrā, wa lā yaghfiru adh-dhunūba illā Anta, fagh-fir lī maghfiratan min ʿindik, war-ḥamnī, innaka Antal-Ghafūrur-Raḥīm.",
+   "es": "Oh Allah, he sido muy injusto conmigo mismo, y nadie perdona los pecados sino Tú, así que perdóname con un perdón de Tu parte y ten misericordia de mí, pues Tú eres el Indulgente, el Misericordioso.",
    "ar": "",
    "currentAudio": [
     "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20113.opus"
    ],
-   "sameTextAs": []
+   "sameTextAs": [
+    "adya_33",
+    "adya_150"
+   ]
   },
   {
    "id": "azkar_114",
@@ -2256,7 +2294,9 @@
    "currentAudio": [
     "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20129.opus"
    ],
-   "sameTextAs": []
+   "sameTextAs": [
+    "azkar_103"
+   ]
   },
   {
    "id": "azkar_130",
@@ -2368,14 +2408,17 @@
    "group": "karb_khawf",
    "groupTitleAr": "أَدْعِيَةُ الْهَمِّ وَالْكَرْبِ وَالْخَوْفِ",
    "groupTitleEs": "Angustia, aflicción y miedo",
-   "text": "اللَّهُمَّ إِنِّي عَبْدُكَ، ابْنُ عَبْدِكَ، ابْنُ أَمَتِكَ، نَاصِيَتِي بِيَدِكَ، مَاضٍ فِيَّ حُكْمُكَ، عَدْلٌ فِيَّ قَضَاؤُكَ، أَسْأَلُكَ بِكُلِّ اسْمٍ هُوَ لَكَ، سَمَّيْتَ بِهِ نَفْسَكَ، أَوْ أَنْزَلْتَهُ فِي كِتَابِكَ، أَوْ عَلَّمْتَهُ أَحَداً مِنْ خَلْقِكَ، أَوِ اسْتَأْثَرْتَ بِهِ فِي عِلْمِ الْغَيْبِ عِنْدَكَ، أَنْ تَجْعَلَ الْقُرْآنَ رَبِيعَ قَلْبِي، وَنُورَ صَدْرِي، وَجَلَاءَ حُزْنِي، وَذَهَابَ هَمِّي.",
-   "latin": "Allāhumma innī ʿabduka, ibnu ʿabdika, ibnu amatika, nāṣiyatī bi-yadik, māḍin fiyya ḥukmuk, ʿadlun fiyya qaḍāʾuk, asʾaluka bi-kulli ismin huwa lak, sammayta bihi nafsak, aw anzaltahu fī kitābik, aw ʿallamtahu aḥadan min khalqik, aw istaʾtharta bihi fī ʿilmi al-ghaybi ʿindak, an tajʿala al-qurʾāna rabīʿa qalbī, wa nūra ṣadrī, wa jalāʾa ḥuznī, wa dhahāba hammī.",
-   "es": "¡Oh Allah! Ciertamente soy Tu siervo, hijo de Tu siervo, hijo de Tu sierva. Mi frente está en Tu mano, Tu juicio se cumple sobre mí y Tu decreto sobre mí es justo. Te pido por cada nombre que Te pertenece, con el que Te has nombrado a Ti mismo, o has revelado en Tu Libro, o has enseñado a alguno de Tus seres creados, o Te has reservado en el conocimiento de lo oculto junto a Ti, que hagas del Corán la primavera de mi corazón, la luz de mi pecho, el alivio de mi tristeza y la liberación de mi preocupación.",
+   "text": "اللَّهُمَّ إِنِّي عَبْدُكَ، ابْنُ عَبْدِكَ، ابْنُ أَمَتِكَ، نَاصِيَتِي بِيَدِكَ، مَاضٍ فِيَّ حُكْمُكَ، عَدْلٌ فِيَّ قَضَاؤُكَ، أَسْأَلُكَ بِكُلِّ اسْمٍ هُوَ لَكَ، سَمَّيْتَ بِهِ نَفْسَكَ، أَوْ أَنْزَلْتَهُ فِي كِتَابِكَ، أَوْ عَلَّمْتَهُ أَحَدًا مِنْ خَلْقِكَ، أَوِ اسْتَأْثَرْتَ بِهِ فِي عِلْمِ الْغَيْبِ عِنْدَكَ، أَنْ تَجْعَلَ الْقُرْآنَ الْعَظِيمَ رَبِيعَ قَلْبِي، وَنُورَ صَدْرِي، وَجِلَاءَ حُزْنِي، وَذَهَابَ هَمِّي.\n",
+   "latin": "Allāhumma innī ʿabduka, ibnu ʿabdika, ibnu amatika. Nāṣiyatī biyadika, māḍin fiyya ḥukmuka, ʿadlun fiyya qaḍāʾuka. Asʾaluka bikulli ismin huwa laka, sammayta bihi nafsaka, aw anzaltahu fī kitābika, aw ʿallamtahu aḥadan min khalqika, aw istaʾtharta bihi fī ʿilmi al-ghaybi ʿindaka, an tajʿala al-Qurʾāna al-ʿaẓīma rabīʿa qalbī, wa nūra ṣadrī, wa jalāʾa ḥuznī, wa dhahāba hammī.",
+   "es": "¡Oh, Allah! Ciertamente, soy Tu siervo, hijo de Tu siervo y de Tu sierva. Mi frente está en Tu mano; Tu decreto se cumple sobre mí y Tu juicio sobre mí es justo. Te suplico por cada uno de los nombres que Te pertenecen, con los que Te has nombrado a Ti mismo, que has revelado en Tu Libro, que has enseñado a alguna de Tus criaturas o que has reservado en el conocimiento de lo oculto que solo Tú posees, que hagas del Noble Corán la primavera de mi corazón, la luz de mi pecho, el alivio de mi tristeza y la desaparición de mis preocupaciones.",
    "ar": "",
    "currentAudio": [
     "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20251.opus"
    ],
-   "sameTextAs": []
+   "sameTextAs": [
+    "adya_251",
+    "adya_273"
+   ]
   },
   {
    "id": "azkar_137",
@@ -2459,14 +2502,17 @@
    "group": "karb_khawf",
    "groupTitleAr": "أَدْعِيَةُ الْهَمِّ وَالْكَرْبِ وَالْخَوْفِ",
    "groupTitleEs": "Angustia, aflicción y miedo",
-   "text": "اللَّهُ اللَّهُ رَبِّي لَا أُشْرِكُ بِهِ شَيْئاً.",
+   "text": "اللَّهُ، اللَّهُ رَبِّي، لَا أُشْرِكُ بِهِ شَيْئًا.",
    "latin": "Allāhu Allāhu rabbī lā ushriku bihi shayʾā.",
    "es": "Allah, Allah es mi Señor, no le asocio absolutamente nada.",
    "ar": "",
    "currentAudio": [
     "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20256.opus"
    ],
-   "sameTextAs": []
+   "sameTextAs": [
+    "adya_256",
+    "adya_276"
+   ]
   },
   {
    "id": "azkar_142",
@@ -2708,14 +2754,15 @@
    "group": "shadaid",
    "groupTitleAr": "الشَّدَائِدُ وَالذُّنُوبُ",
    "groupTitleEs": "Dificultades, deudas y pecados",
-   "text": "اللَّهُمَّ اكْفِنِي بِحَلَالِكَ عَنْ حَرَامِكَ، وَأَغْنِنِي بِفَضْلِكَ عَمَّنْ سِوَاكَ.",
-   "latin": "Allāhumma ikfinī bi-ḥalālika ʿan ḥarāmik, wa aghninī bi-faḍlika ʿamman siwāk.",
-   "es": "¡Oh Allah! Haz que lo lícito me sea suficiente frente a lo ilícito, y enriquéceme con Tu favor prescindiendo de cualquier otro fuera de Ti.",
+   "text": "اللَّهُمَّ اكْفِنِي بِحَلَالِكَ عَنْ حَرَامِكَ وَأَغْنِنِي بِفَضْلِكَ عَمَّنْ سِوَاكَ.",
+   "latin": "Allāhummak-finī bi-ḥalālika ʿan ḥarāmika wa aghninī bi-faḍlika ʿamman siwāk.",
+   "es": "¡Oh Allah! Haz que Tu sustento lícito me sea suficiente frente a lo ilícito, y enriquéceme con Tu favor prescindiendo de cualquier otro fuera de Ti.",
    "ar": "",
    "currentAudio": [
-    "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20156.opus"
+    "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2056.opus"
    ],
    "sameTextAs": [
+    "adya_56",
     "adya_110",
     "adya_259"
    ]
@@ -2841,14 +2888,16 @@
    "group": "radd_kayd_shayatin",
    "groupTitleAr": "مَا يَقُولُ لِرَدِّ كَيْدِ مَرَدَةِ الشَّيَاطِينِ",
    "groupTitleEs": "Súplica para repeler la trama de los demonios rebeldes",
-   "text": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ الَّتِي لَا يُجَاوِزُهُنَّ بَرٌّ وَلَا فَاجِرٌ: مِنْ شَرِّ مَا خَلَقَ، وَبَرَأَ وَذَرَأَ، وَمِنْ شَرِّ مَا يَنْزِلُ مِنَ السَّمَاءِ، وَمِنْ شَرِّ مَا يَعْرُجُ فِيهَا، وَمِنْ شَرِّ مَا ذَرَأَ فِي الأَرْضِ، وَمِنْ شَرِّ مَا يَخْرُجُ مِنْهَا، وَمِنْ شَرِّ فِتَنِ اللَّيْلِ وَالنَّهَارِ، وَمِنْ شَرِّ كُلِّ طَارِقٍ إِلَّا طَارِقاً يَطْرُقُ بِخَيْرٍ يَا رَحْمَنُ.",
-   "latin": "Aʿūdhu bi-kalimāti Allāhi at-tāmmāti allatī lā yujāwizuhunna barrun wa lā fājir: min sharri mā khalaqa, wa baraʾa wa dharaʾa, wa min sharri mā yanzilu minas-samāʾi, wa min sharri mā yaʿruju fīhā, wa min sharri mā dharaʾa fil-arḍi, wa min sharri mā yakhruju minhā, wa min sharri fitani al-layli wan-nahār, wa min sharri kulli ṭāriqin illā ṭāriqan yaṭruqu bi-khayrin yā raḥmān.",
-   "es": "Me refugio en las palabras perfectas de Allah, que ningún piadoso ni perverso puede traspasar: del mal de lo que creó, concibió y multiplicó; del mal de lo que desciende del cielo y de lo que asciende a él; del mal de lo que se multiplica en la tierra y de lo que sale de ella; del mal de las pruebas de la noche y del día; y del mal de todo visitante nocturno, excepto aquel que trae el bien, ¡oh Misericordioso!",
+   "text": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ الَّتِي لَا يُجَاوِزُهُنَّ بَرٌّ وَلَا فَاجِرٌ، مِنْ شَرِّ مَا خَلَقَ وَبَرَأَ وَذَرَأَ، وَمِنْ شَرِّ مَا يَنْزِلُ مِنَ السَّمَاءِ، وَمِنْ شَرِّ مَا يَعْرُجُ فِيهَا، وَمِنْ شَرِّ مَا ذَرَأَ فِي الْأَرْضِ، وَمِنْ شَرِّ مَا يَخْرُجُ مِنْهَا، وَمِنْ شَرِّ فِتَنِ اللَّيْلِ وَالنَّهَارِ، وَمِنْ شَرِّ كُلِّ طَارِقٍ إِلَّا طَارِقًا يَطْرُقُ بِخَيْرٍ يَا رَحْمَنُ",
+   "latin": "Aʿūdhu bi-kalimātillāhit-tāmmātil-latī lā yujāwizuhunna barrun wa lā fājir, min sharri mā khalaqa wa baraʾa wa dharaʾ, wa min sharri mā yanzilu minas-samāʾ, wa min sharri mā yaʿruju fīhā, wa min sharri mā dharaʾa fil-arḍ, wa min sharri mā yakhruju minhā, wa min sharri fitanil-layli wan-nahār, wa min sharri kulli ṭāriqin illā ṭāriqan yaṭruqu bi-khayr, yā Raḥmān.",
+   "es": "Me refugio en las palabras perfectas de Allah, que ni el piadoso ni el malvado pueden traspasar, del mal de lo que Él ha creado, originado y multiplicado; del mal de lo que desciende del cielo y del mal de lo que asciende a él; del mal de lo que ha esparcido en la tierra y del mal de lo que sale de ella; del mal de las pruebas de la noche y del día, y del mal de todo visitante nocturno, salvo el que viene con el bien. ¡Oh, Compasivo!",
    "ar": "",
    "currentAudio": [
     "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya52.opus"
    ],
-   "sameTextAs": []
+   "sameTextAs": [
+    "ruqyah_52"
+   ]
   },
   {
    "id": "azkar_165",
@@ -3421,14 +3470,17 @@
    "group": "marid",
    "groupTitleAr": "أَذْكَارُ الْمَرِيضِ",
    "groupTitleEs": "El enfermo",
-   "text": "أَسْأَلُ اللَّهَ الْعَظِيمَ رَبَّ الْعَرْشِ الْعَظِيمِ أَنْ يَشْفِيَكَ.",
-   "latin": "Asʾalu Allāha al-ʿaẓīma rabba al-ʿarshi al-ʿaẓīmi an yashfiyak.",
-   "es": "Ruego a Allah el Grandioso, Señor del Trono grandioso, que te sane. (Siete veces).",
+   "text": "أَسْأَلُ اللَّهَ الْعَظِيمَ، رَبَّ الْعَرْشِ الْعَظِيمِ، أَنْ يَشْفِيَكَ",
+   "latin": "Asʾalullāhal-ʿAẓīm, Rabbal-ʿarshil-ʿaẓīm, an yashfiyak.",
+   "es": "Pido a Allah, el Grandioso, Señor del Trono grandioso, que te cure. (Siete veces al visitar al enfermo. Abu Dawud y At-Tirmidhi)",
    "ar": "",
    "currentAudio": [
-    "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20199.opus"
+    "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya16.opus"
    ],
-   "sameTextAs": []
+   "sameTextAs": [
+    "ruqyah_16",
+    "ruqyah_36"
+   ]
   },
   {
    "id": "azkar_200",
@@ -4358,14 +4410,17 @@
    "group": "adya_quraniya",
    "groupTitleAr": "الْأَدْعِيَةُ الْقُرْآنِيَّةُ",
    "groupTitleEs": "Súplicas del Corán",
-   "text": "﴿حَسۡبِيَ ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَۖ عَلَيۡهِ تَوَكَّلۡتُۖ وَهُوَ رَبُّ ٱلۡعَرۡشِ ٱلۡعَظِيمِ ١٢٩﴾",
-   "latin": "ḥasbiyallāhu lā ilāha illā Huwa, ʿalayhi tawakkaltu wa Huwa Rabbul-ʿArshil-ʿAẓīm.",
-   "es": "«Me es suficiente con Allah, no hay otra divinidad salvo Él, a Él me encomiendo y Él es el Señor del Trono grandioso». — Isa García",
+   "text": "حَسْبِيَ اللَّهُ لَا إِلَهَ إِلَّا هُوَ عَلَيْهِ تَوَكَّلْتُ وَهُوَ رَبُّ الْعَرْشِ الْعَظِيمِ.",
+   "latin": "Ḥasbiy-Allāhu lā ilāha illā huwa ʿalayhi tawakkaltu wa huwa Rabbul-ʿarshil-ʿaẓīm.",
+   "es": "Allah me basta; no hay más divinidad que Él. En Él he depositado mi confianza y Él es el Señor del Trono Grandioso.",
    "ar": "",
    "currentAudio": [
-    "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q009-129.opus"
+    "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2011.opus"
    ],
-   "sameTextAs": []
+   "sameTextAs": [
+    "azkar_11",
+    "azkar_35"
+   ]
   },
   {
    "id": "adya_16",
@@ -4666,9 +4721,13 @@
    "es": "¡Oh, Allah! Tú eres mi Señor, no hay divinidad digna de adoración excepto Tú. Tú me has creado y yo soy Tu siervo. Me mantengo fiel a Tu pacto y a Tu promesa tanto como puedo.\n\nMe refugio en Ti del mal de lo que he hecho. Reconozco ante Ti Tus bendiciones sobre mí y reconozco mis pecados. Así que perdóname, pues nadie puede perdonar los pecados excepto Tú.",
    "ar": "",
    "currentAudio": [
-    "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2032.opus"
+    "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%207.opus"
    ],
-   "sameTextAs": []
+   "sameTextAs": [
+    "azkar_7",
+    "azkar_31",
+    "adya_149"
+   ]
   },
   {
    "id": "adya_33",
@@ -4677,14 +4736,17 @@
    "group": "adya_nabawiya",
    "groupTitleAr": "أَدْعِيَةٌ نَبَوِيَّةٌ مَأْثُورَةٌ",
    "groupTitleEs": "Súplicas Proféticas (Del Hadiz)",
-   "text": "اللَّهُمَّ إِنِّي ظَلَمْتُ نَفْسِي ظُلْمًا كَثِيرًا، وَلَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ، فَاغْفِرْ لِي مَغْفِرَةً مِنْ عِنْدِكَ وَارْحَمْنِي إِنَّكَ أَنْتَ الْغَفُورُ الرَّحِيمُ.",
-   "latin": "Allāhumma innī ẓalamtu nafsī ẓulman kathīran, wa lā yaghfirudh-dhunūba illā ant, faghfir lī maghfiratan min ʿindika war-ḥamnī innaka antal-Ghafūrur-Raḥīm",
-   "es": "¡Oh, Allah! Ciertamente, he sido muy injusto conmigo mismo, y nadie puede perdonar los pecados excepto Tú. Así que concédeme un perdón que provenga de Ti y ten misericordia de mí. En verdad, Tú eres el Indulgente, el Misericordioso.",
+   "text": "اللَّهُمَّ إِنِّي ظَلَمْتُ نَفْسِي ظُلْمًا كَثِيرًا، وَلَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ، فَاغْفِرْ لِي مَغْفِرَةً مِنْ عِنْدِكَ، وَارْحَمْنِي، إِنَّكَ أَنْتَ الغَفُورُ الرَّحِيمُ.",
+   "latin": "Allāhumma innī ẓalamtu nafsī ẓulman kathīrā, wa lā yaghfiru adh-dhunūba illā Anta, fagh-fir lī maghfiratan min ʿindik, war-ḥamnī, innaka Antal-Ghafūrur-Raḥīm.",
+   "es": "Oh Allah, he sido muy injusto conmigo mismo, y nadie perdona los pecados sino Tú, así que perdóname con un perdón de Tu parte y ten misericordia de mí, pues Tú eres el Indulgente, el Misericordioso.",
    "ar": "",
    "currentAudio": [
-    "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2033.opus"
+    "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20113.opus"
    ],
-   "sameTextAs": []
+   "sameTextAs": [
+    "azkar_113",
+    "adya_150"
+   ]
   },
   {
    "id": "adya_34",
@@ -4711,14 +4773,16 @@
    "group": "adya_nabawiya",
    "groupTitleAr": "أَدْعِيَةٌ نَبَوِيَّةٌ مَأْثُورَةٌ",
    "groupTitleEs": "Súplicas Proféticas (Del Hadiz)",
-   "text": "اللَّهُمَّ اغْفِرْ لِي ذَنْبِي كُلَّهُ، دِقَّهُ، وَجِلَّهُ، وَأَوَّلَهُ، وَآخِرَهُ، وَعَلَانِيَتَهُ، وَسِرَّهُ.",
-   "latin": "Allāhummagh-fir lī dhanbī kullahu: diqqahū wa jillahū, wa awwalahū wa ākhirahū, wa ʿalāniyatahū wa sirrah.",
-   "es": "¡Oh, Allah! Perdona todos mis pecados: los pequeños y los grandes, los primeros y los últimos, los cometidos públicamente y los cometidos en secreto.",
+   "text": "اللَّهُمَّ اغْفِرْ لِي ذَنْبِي كُلَّهُ: دِقَّهُ وَجِلَّهُ، وَأَوَّلَهُ وَآخِرَهُ، وَعَلَانِيَّتَهُ وَسِرَّهُ.",
+   "latin": "Allāhumma ighfir lī dhanbī kullah: diqqahu wa jillahu, wa awwalahu wa ākhirahu, wa ʿalāniyatahu wa sirrah.",
+   "es": "¡Oh Allah! Perdóname todos mis pecados: los pequeños y los grandes, los primeros y los últimos, los públicos y los secretos.",
    "ar": "",
    "currentAudio": [
-    "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2035.opus"
+    "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20105.opus"
    ],
-   "sameTextAs": []
+   "sameTextAs": [
+    "azkar_105"
+   ]
   },
   {
    "id": "adya_36",
@@ -4782,14 +4846,19 @@
    "group": "adya_nabawiya",
    "groupTitleAr": "أَدْعِيَةٌ نَبَوِيَّةٌ مَأْثُورَةٌ",
    "groupTitleEs": "Súplicas Proféticas (Del Hadiz)",
-   "text": "اللَّهُمَّ رَبَّ السَّمَوَاتِ وَرَبَّ الْأَرْضِ وَرَبَّ الْعَرْشِ الْعَظِيمِ، رَبَّنَا وَرَبَّ كُلِّ شَيْءٍ، فَالِقَ الْحَبِّ وَالنَّوَى وَمُنْزِلَ التَّوْرَاةِ وَالْإِنْجِيلِ وَالْفُرْقَانِ، أَعُوذُ بِكَ مِنْ شَرِّ كُلِّ شَيْءٍ أَنْتَ آخِذٌ بِنَاصِيَتِهِ، اللَّهُمَّ أَنْتَ الْأَوَّلُ فَلَيْسَ قَبْلَكَ شَيْءٌ، وَأَنْتَ الْآخِرُ فَلَيْسَ بَعْدَكَ شَيْءٌ، وَأَنْتَ الظَّاهِرُ فَلَيْسَ فَوْقَكَ شَيْءٌ، وَأَنْتَ الْبَاطِنُ فَلَيْسَ دُونَكَ شَيْءٌ، اقْضِ عَنَّا الدَّيْنَ وَأَغْنِنَا مِنَ الْفَقْرِ.",
-   "latin": "Allāhumma Rabbas-samāwāti wa Rabbal-arḍi wa Rabbal-ʿarshil-ʿaẓīm, Rabbanā wa Rabba kulli shayʾ, Fāliqal-ḥabbi wan-nawā wa Munzilat-Tawrāti wal-Injīli wal-Furqān, aʿūdhu bika min sharri kulli shayʾin Anta ākhidhun bi-nāṣiyatih. Allāhumma Antal-Awwalu fa-laysa qablaka shayʾ, wa Antal-Ākhiru fa-laysa baʿdaka shayʾ, wa Antaẓ-Ẓāhiru fa-laysa fawqaka shayʾ, wa Antal-Bāṭinu fa-laysa dūnaka shayʾ, iqḍi ʿannad-dayna wa aghninā minal-faqr.",
-   "es": "¡Oh Allah, Señor de los cielos, de la tierra y del Trono grandioso; Señor nuestro y Señor de todas las cosas! Tú haces brotar el grano y el hueso de los frutos, y revelaste la Torá, el Evangelio y el Furqán (el Criterio). Me refugio en Ti del mal de todas las cosas, pues Tú tienes pleno dominio sobre ellas. ¡Oh Allah! Tú eres el Primero y nada existe antes de Ti; Tú eres el Último y nada existe después de Ti; Tú eres el Manifiesto y nada está por encima de Ti; y Tú eres el Oculto y nada está más allá de Ti. Satisface nuestras deudas y líbranos de la pobreza.",
+   "text": "اللَّهُمَّ رَبَّ السَّمَوَاتِ السَّبْعِ وَرَبَّ الأَرْضِ، وَرَبَّ الْعَرْشِ الْعَظِيمِ، رَبَّنَا وَرَبَّ كُلِّ شَيْءٍ، فَالِقَ الْحَبِّ وَالنَّوَى، وَمُنْزِلَ التَّوْرَاةِ وَالْإِنْجِيلِ، وَالْفُرْقَانِ، أَعُوذُ بِكَ مِنْ شَرِّ كُلِّ شَيْءٍ أَنْتَ آخِذٌ بِنَاصِيَتِهِ. اللَّهُمَّ أَنْتَ الأَوَّلُ فَلَيْسَ قَبْلَكَ شَيْءٌ، وَأَنْتَ الآخِرُ فَلَيْسَ بَعْدَكَ شَيْءٌ، وَأَنْتَ الظَّاهِرُ فَلَيْسَ فَوْقَكَ شَيْءٌ، وَأَنْتَ الْبَاطِنُ فَلَيْسَ دُونَكَ شَيْءٌ، اقْضِ عَنَّا الدَّيْنَ وَأَغْنِنَا مِنَ الْفَقْرِ.",
+   "latin": "Allāhumma rabba as-samāwāti as-sabʿi wa-rabbal-arḍi wa-rabba al-ʿarshi al-ʿaẓīm, rabbanā wa-rabba kulli shayʾ, fāliqal-ḥabbi wan-nawā, wa-munzila at-tawrāti wal-injīli wal-furqān, aʿūdhu bika min sharri kulli shayʾin anta ākhidhun bi-nāṣiyatih. Allāhumma anta al-awwalu fa-laysa qablaka shayʾ, wa-anta al-ākhiru fa-laysa baʿdaka shayʾ, wa-anta aẓ-ẓāhiru fa-laysa fawqaka shayʾ, wa-anta al-bāṭinu fa-laysa dūnaka shayʾ, iqḍi ʿannā ad-dayna wa-aghninā minal-faqr.",
+   "es": "¡Oh Allah! Señor de los siete cielos, Señor de la Tierra y Señor del Grandioso Trono, Señor nuestro y Señor de todas las cosas, que haces germinar el grano y el hueso, revelador de la Torá, del Evangelio y del Criterio (el Corán). Me refugio en Ti del mal de toda cosa que esté bajo Tu dominio. ¡Oh Allah! Tú eres el Primero y no hay nada antes de Ti; Tú eres el Último y no hay nada después de Ti; Tú eres el Manifiesto y no hay nada por encima de Ti; Tú eres el Oculto y no hay nada más allá de Ti. Salda nuestras deudas y líbranos de la pobreza.",
    "ar": "",
    "currentAudio": [
-    "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2039.opus"
+    "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2059.opus"
    ],
-   "sameTextAs": []
+   "sameTextAs": [
+    "azkar_59",
+    "adya_107",
+    "adya_113",
+    "adya_257"
+   ]
   },
   {
    "id": "adya_40",
@@ -5034,16 +5103,17 @@
    "group": "adya_nabawiya",
    "groupTitleAr": "أَدْعِيَةٌ نَبَوِيَّةٌ مَأْثُورَةٌ",
    "groupTitleEs": "Súplicas Proféticas (Del Hadiz)",
-   "text": "اللَّهُمَّ عَالِمَ الْغَيْبِ وَالشَّهَادَةِ فَاطِرَ السَّمَاوَاتِ وَالأَرْضِ، رَبَّ كُلِّ شَيْءٍ وَمَلِيكَهُ، أَشْهَدُ أَنْ لاَ إِلَهَ إِلاَّ أَنْتَ، أَعُوذُ بِكَ مِنْ شَرِّ نَفْسِي، وَمِنْ شَرِّ الشَّيْطَانِ وَشِرْكِهِ، وَأَنْ أَقْتَرِفَ عَلَى نَفْسِي سُوءًا أَوْ أَجُرَّهُ إِلَى مُسْلِمٍ.",
+   "text": "اللَّهُمَّ عَالِمَ الْغَيْبِ وَالشَّهَادَةِ فَاطِرَ السَّمَاوَاتِ وَالأَرْضِ، رَبَّ كُلِّ شَيْءٍ وَمَلِيكَهُ، أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا أَنْتَ، أَعُوذُ بِكَ مِنْ شَرِّ نَفْسِي، وَمِنْ شَرِّ الشَّيْطَانِ وَشِرْكِهِ، وَأَنْ أَقْتَرِفَ عَلَى نَفْسِي سُوءاً أَوْ أَجُرَّهُ إِلَى مُسْلِمٍ.",
    "latin": "Allāhumma ʿālimal-ghaybi wash-shahādati fāṭiras-samāwāti wal-arḍ, Rabba kulli shayʾin wa malīkah, ash-hadu an lā ilāha illā ant, aʿūdhu bika min sharri nafsī, wa min sharrish-shayṭāni wa shirkihi, wa an aqtarifa ʿalā nafsī sūʾan aw ajurrahū ilā muslim.",
-   "es": "¡Oh Allah! Conocedor de lo oculto y de lo manifiesto, Creador de los cielos y de la tierra, Señor de todas las cosas y su Soberano. Testifico que no hay más divinidad que Tú. Me refugio en Ti del mal de mi alma, del mal del Shaitán y de su idolatría, y de cometer un mal contra mí mismo o infligírselo a un musulmán.",
+   "es": "¡Oh Allah! Conocedor de lo oculto y de lo manifiesto, Creador de los cielos y de la tierra, Señor de todas las cosas y su Soberano. Testifico que no hay más divinidad que Tú. Me refugio en Ti del mal de mi alma, del mal de Shaitán y de su idolatría, y de cometer un mal contra mí mismo o infligírselo a un musulmán.",
    "ar": "",
    "currentAudio": [
-    "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2054.opus"
+    "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2013.opus"
    ],
    "sameTextAs": [
     "azkar_13",
-    "azkar_37"
+    "azkar_37",
+    "azkar_61"
    ]
   },
   {
@@ -5076,7 +5146,11 @@
    "currentAudio": [
     "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2056.opus"
    ],
-   "sameTextAs": []
+   "sameTextAs": [
+    "azkar_156",
+    "adya_110",
+    "adya_259"
+   ]
   },
   {
    "id": "adya_57",
@@ -5145,7 +5219,9 @@
    "currentAudio": [
     "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2060.opus"
    ],
-   "sameTextAs": []
+   "sameTextAs": [
+    "azkar_110"
+   ]
   },
   {
    "id": "adya_61",
@@ -6178,14 +6254,19 @@
    "group": "adya_rizq",
    "groupTitleAr": "أَدْعِيَةُ الرِّزْقِ وَقَضَاءِ الدَّيْنِ",
    "groupTitleEs": "Súplicas para el Sustento y las Deudas",
-   "text": "اللَّهُمَّ رَبَّ السَّمَاوَاتِ السَّبْعِ وَرَبَّ العَرْشِ العَظِيمِ، رَبَّنَا وَرَبَّ كُلِّ شَيْءٍ، مُنْزِلَ التَّوْرَاةِ وَالإِنْجِيلِ وَالفُرْقَانِ، فَالِقَ الحَبِّ وَالنَّوَى، أَعُوذُ بِكَ مِنْ شَرِّ كُلِّ شَيْءٍ أَنْتَ آخِذٌ بِنَاصِيَتِهِ، أَنْتَ الأَوَّلُ فَلَيْسَ قَبْلَكَ شَيْءٌ، وَأَنْتَ الآخِرُ فَلَيْسَ بَعْدَكَ شَيْءٌ، وَأَنْتَ الظَّاهِرُ فَلَيْسَ فَوْقَكَ شَيْءٌ، وَأَنْتَ البَاطِنُ فَلَيْسَ دُونَكَ شَيْءٌ، اقْضِ عَنَّا الدَّيْنَ وَأَغْنِنَا مِنَ الفَقْرِ.",
-   "latin": "Allāhumma Rabbas-samāwātis-sabʿi wa Rabbal-ʿarshil-ʿaẓīm, Rabbanā wa Rabba kulli shayʾ, Munzilat-Tawrāti wal-Injīli wal-Furqān, Fāliqal-ḥabbi wan-nawā, aʿūdhu bika min sharri kulli shayʾin Anta ākhidhun bi-nāṣiyatih, Antal-Awwalu falaysa qablaka shayʾ, wa Antal-Ākhiru falaysa baʿdaka shayʾ, wa Antaẓ-Ẓāhiru falaysa fawqaka shayʾ, wa Antal-Bāṭinu falaysa dūnaka shayʾ, iqḍi ʿannad-dayna wa aghninā minal-faqr.",
-   "es": "¡Oh Allah, Señor de los siete cielos y Señor del Trono inmenso, Señor nuestro y Señor de todas las cosas! Revelador de la Torá, el Evangelio y el Criterio (el Corán), Quien hiende el grano y las semillas, me refugio en Ti del mal de toda cosa cuya frente está bajo Tu dominio. Tú eres el Primero, nada hubo antes de Ti; Tú eres el Último, nada habrá después de Ti; Tú eres el Manifiesto, nada está por encima de Ti; y Tú eres el Oculto, nada está más allá de Ti. Paga nuestras deudas y líbranos de la pobreza.",
+   "text": "اللَّهُمَّ رَبَّ السَّمَوَاتِ السَّبْعِ وَرَبَّ الأَرْضِ، وَرَبَّ الْعَرْشِ الْعَظِيمِ، رَبَّنَا وَرَبَّ كُلِّ شَيْءٍ، فَالِقَ الْحَبِّ وَالنَّوَى، وَمُنْزِلَ التَّوْرَاةِ وَالْإِنْجِيلِ، وَالْفُرْقَانِ، أَعُوذُ بِكَ مِنْ شَرِّ كُلِّ شَيْءٍ أَنْتَ آخِذٌ بِنَاصِيَتِهِ. اللَّهُمَّ أَنْتَ الأَوَّلُ فَلَيْسَ قَبْلَكَ شَيْءٌ، وَأَنْتَ الآخِرُ فَلَيْسَ بَعْدَكَ شَيْءٌ، وَأَنْتَ الظَّاهِرُ فَلَيْسَ فَوْقَكَ شَيْءٌ، وَأَنْتَ الْبَاطِنُ فَلَيْسَ دُونَكَ شَيْءٌ، اقْضِ عَنَّا الدَّيْنَ وَأَغْنِنَا مِنَ الْفَقْرِ.",
+   "latin": "Allāhumma rabba as-samāwāti as-sabʿi wa-rabbal-arḍi wa-rabba al-ʿarshi al-ʿaẓīm, rabbanā wa-rabba kulli shayʾ, fāliqal-ḥabbi wan-nawā, wa-munzila at-tawrāti wal-injīli wal-furqān, aʿūdhu bika min sharri kulli shayʾin anta ākhidhun bi-nāṣiyatih. Allāhumma anta al-awwalu fa-laysa qablaka shayʾ, wa-anta al-ākhiru fa-laysa baʿdaka shayʾ, wa-anta aẓ-ẓāhiru fa-laysa fawqaka shayʾ, wa-anta al-bāṭinu fa-laysa dūnaka shayʾ, iqḍi ʿannā ad-dayna wa-aghninā minal-faqr.",
+   "es": "¡Oh Allah! Señor de los siete cielos, Señor de la Tierra y Señor del Grandioso Trono, Señor nuestro y Señor de todas las cosas, que haces germinar el grano y el hueso, revelador de la Torá, del Evangelio y del Criterio (el Corán). Me refugio en Ti del mal de toda cosa que esté bajo Tu dominio. ¡Oh Allah! Tú eres el Primero y no hay nada antes de Ti; Tú eres el Último y no hay nada después de Ti; Tú eres el Manifiesto y no hay nada por encima de Ti; Tú eres el Oculto y no hay nada más allá de Ti. Salda nuestras deudas y líbranos de la pobreza.",
    "ar": "",
    "currentAudio": [
-    "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20107.opus"
+    "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2059.opus"
    ],
-   "sameTextAs": []
+   "sameTextAs": [
+    "azkar_59",
+    "adya_39",
+    "adya_113",
+    "adya_257"
+   ]
   },
   {
    "id": "adya_108",
@@ -6228,15 +6309,16 @@
    "group": "adya_rizq",
    "groupTitleAr": "أَدْعِيَةُ الرِّزْقِ وَقَضَاءِ الدَّيْنِ",
    "groupTitleEs": "Súplicas para el Sustento y las Deudas",
-   "text": "اللَّهُمَّ اكْفِنِي بِحَلَالِكَ عَنْ حَرَامِكَ، وَأَغْنِنِي بِفَضْلِكَ عَمَّنْ سِوَاكَ.",
-   "latin": "Allāhummak-finī bi-ḥalālika ʿan ḥarāmik, wa aghninī bi-faḍlika ʿamman siwāk.",
-   "es": "Oh Allah, haz que me baste con lo lícito frente a lo prohibido, y enriquéceme con Tu gracia para no necesitar de nadie más.",
+   "text": "اللَّهُمَّ اكْفِنِي بِحَلَالِكَ عَنْ حَرَامِكَ وَأَغْنِنِي بِفَضْلِكَ عَمَّنْ سِوَاكَ.",
+   "latin": "Allāhummak-finī bi-ḥalālika ʿan ḥarāmika wa aghninī bi-faḍlika ʿamman siwāk.",
+   "es": "¡Oh Allah! Haz que Tu sustento lícito me sea suficiente frente a lo ilícito, y enriquéceme con Tu favor prescindiendo de cualquier otro fuera de Ti.",
    "ar": "",
    "currentAudio": [
-    "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20110.opus"
+    "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2056.opus"
    ],
    "sameTextAs": [
     "azkar_156",
+    "adya_56",
     "adya_259"
    ]
   },
@@ -6254,7 +6336,9 @@
    "currentAudio": [
     "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20111.opus"
    ],
-   "sameTextAs": []
+   "sameTextAs": [
+    "adya_260"
+   ]
   },
   {
    "id": "adya_112",
@@ -6280,14 +6364,17 @@
    "groupTitleAr": "أَدْعِيَةُ الرِّزْقِ وَقَضَاءِ الدَّيْنِ",
    "groupTitleEs": "Súplicas para el Sustento y las Deudas",
    "text": "اللَّهُمَّ رَبَّ السَّمَوَاتِ السَّبْعِ وَرَبَّ الأَرْضِ، وَرَبَّ الْعَرْشِ الْعَظِيمِ، رَبَّنَا وَرَبَّ كُلِّ شَيْءٍ، فَالِقَ الْحَبِّ وَالنَّوَى، وَمُنْزِلَ التَّوْرَاةِ وَالْإِنْجِيلِ، وَالْفُرْقَانِ، أَعُوذُ بِكَ مِنْ شَرِّ كُلِّ شَيْءٍ أَنْتَ آخِذٌ بِنَاصِيَتِهِ. اللَّهُمَّ أَنْتَ الأَوَّلُ فَلَيْسَ قَبْلَكَ شَيْءٌ، وَأَنْتَ الآخِرُ فَلَيْسَ بَعْدَكَ شَيْءٌ، وَأَنْتَ الظَّاهِرُ فَلَيْسَ فَوْقَكَ شَيْءٌ، وَأَنْتَ الْبَاطِنُ فَلَيْسَ دُونَكَ شَيْءٌ، اقْضِ عَنَّا الدَّيْنَ وَأَغْنِنَا مِنَ الْفَقْرِ.",
-   "latin": "Allāhumma rabba as-samāwāti as-sabʿi wa-rabba al-arḍi wa-rabba al-ʿarshi al-ʿaẓīm, rabbanā wa-rabba kulli shayʾ, fāliqal-ḥabbi wan-nawā, wa-munzila at-tawrāti wal-injīli wal-furqān, aʿūdhu bika min sharri kulli shayʾin anta ākhidhun bi-nāṣiyatih. Allāhumma anta al-awwalu fa-laysa qablaka shayʾ, wa-anta al-ākhiru fa-laysa baʿdaka shayʾ, wa-anta aẓ-ẓāhiru fa-laysa fawqaka shayʾ, wa-anta al-bāṭinu fa-laysa dūnaka shayʾ, iqḍi ʿannā ad-dayna wa-aghninā mina al-faqr.",
+   "latin": "Allāhumma rabba as-samāwāti as-sabʿi wa-rabbal-arḍi wa-rabba al-ʿarshi al-ʿaẓīm, rabbanā wa-rabba kulli shayʾ, fāliqal-ḥabbi wan-nawā, wa-munzila at-tawrāti wal-injīli wal-furqān, aʿūdhu bika min sharri kulli shayʾin anta ākhidhun bi-nāṣiyatih. Allāhumma anta al-awwalu fa-laysa qablaka shayʾ, wa-anta al-ākhiru fa-laysa baʿdaka shayʾ, wa-anta aẓ-ẓāhiru fa-laysa fawqaka shayʾ, wa-anta al-bāṭinu fa-laysa dūnaka shayʾ, iqḍi ʿannā ad-dayna wa-aghninā minal-faqr.",
    "es": "¡Oh Allah! Señor de los siete cielos, Señor de la Tierra y Señor del Grandioso Trono, Señor nuestro y Señor de todas las cosas, que haces germinar el grano y el hueso, revelador de la Torá, del Evangelio y del Criterio (el Corán). Me refugio en Ti del mal de toda cosa que esté bajo Tu dominio. ¡Oh Allah! Tú eres el Primero y no hay nada antes de Ti; Tú eres el Último y no hay nada después de Ti; Tú eres el Manifiesto y no hay nada por encima de Ti; Tú eres el Oculto y no hay nada más allá de Ti. Salda nuestras deudas y líbranos de la pobreza.",
    "ar": "",
    "currentAudio": [
-    "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2039.opus"
+    "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2059.opus"
    ],
    "sameTextAs": [
-    "azkar_59"
+    "azkar_59",
+    "adya_39",
+    "adya_107",
+    "adya_257"
    ]
   },
   {
@@ -6884,14 +6971,18 @@
    "group": "adya_tawba_maghfirah",
    "groupTitleAr": "أَدْعِيَةُ التَّوْبَةِ وَالْمَغْفِرَةِ",
    "groupTitleEs": "Súplicas para el Arrepentimiento y el Perdón",
-   "text": "اللَّهُمَّ أَنْتَ رَبِّي، لَا إِلَهَ إِلَّا أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ، وَأَبُوءُ بِذَنْبِي، فَاغْفِرْ لِي، فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ.",
-   "latin": "Allāhumma Anta Rabbī, lā ilāha illā Anta, khalaqtanī wa anā ʿabduka, wa anā ʿalā ʿahdika wa waʿdika mā staṭaʿtu, aʿūdhu bika min sharri mā ṣanaʿtu, abūʾu laka bi-niʿmatika ʿalayya, wa abūʾu bi-dhanbī, fagh-fir lī, fa-innahū lā yaghfiru adh-dhunūba illā Anta.",
-   "es": "¡Oh Allah! Tú eres mi Señor; no hay divinidad digna de adoración excepto Tú. Me creaste y soy Tu siervo; me mantengo en Tu pacto y promesa tanto como puedo. Me refugio en Ti del mal que he cometido. Reconozco ante Ti Tus favores sobre mí y reconozco mi pecado. Perdóname, pues nadie perdona los pecados sino Tú. (Súplica del perdón supremo; Sahih al-Bujari)",
+   "text": "اللَّهُمَّ أَنْتَ رَبِّي لَا إِلَهَ إِلَّا أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ، وَأَبُوءُ لَكَ بِذَنْبِي فَاغْفِرْ لِي، فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ",
+   "latin": "Allāhumma anta Rabbī lā ilāha illā ant, khalaqtanī wa anā ʿabduk, wa anā ʿalā ʿahdika wa waʿdika mā staṭaʿtu, aʿūdhu bika min sharri mā ṣanaʿtu, abūʾu laka bi-niʿmatika ʿalayya, wa abūʾu laka bi-dhanbī faghfir lī fa-innahū lā yaghfirudh-dhunūba illā ant.",
+   "es": "¡Oh, Allah! Tú eres mi Señor, no hay divinidad digna de adoración excepto Tú. Tú me has creado y yo soy Tu siervo. Me mantengo fiel a Tu pacto y a Tu promesa tanto como puedo.\n\nMe refugio en Ti del mal de lo que he hecho. Reconozco ante Ti Tus bendiciones sobre mí y reconozco mis pecados. Así que perdóname, pues nadie puede perdonar los pecados excepto Tú.",
    "ar": "",
    "currentAudio": [
-    "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20149.opus"
+    "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%207.opus"
    ],
-   "sameTextAs": []
+   "sameTextAs": [
+    "azkar_7",
+    "azkar_31",
+    "adya_32"
+   ]
   },
   {
    "id": "adya_150",
@@ -6905,9 +6996,12 @@
    "es": "Oh Allah, he sido muy injusto conmigo mismo, y nadie perdona los pecados sino Tú, así que perdóname con un perdón de Tu parte y ten misericordia de mí, pues Tú eres el Indulgente, el Misericordioso.",
    "ar": "",
    "currentAudio": [
-    "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2033.opus"
+    "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20113.opus"
    ],
-   "sameTextAs": []
+   "sameTextAs": [
+    "azkar_113",
+    "adya_33"
+   ]
   },
   {
    "id": "adya_151",
@@ -7120,7 +7214,9 @@
    "currentAudio": [
     "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20163.opus"
    ],
-   "sameTextAs": []
+   "sameTextAs": [
+    "azkar_76"
+   ]
   },
   {
    "id": "adya_164",
@@ -8547,6 +8643,7 @@
     "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20251.opus"
    ],
    "sameTextAs": [
+    "azkar_136",
     "adya_273"
    ]
   },
@@ -8635,14 +8732,17 @@
    "group": "adya_hamm_huzn",
    "groupTitleAr": "أَدْعِيَةُ الْهَمِّ وَالْحَزَنِ",
    "groupTitleEs": "Súplicas para la Ansiedad y la Tristeza",
-   "text": "اللَّهُ؛ اللَّهُ رَبِّي، لَا أُشْرِكُ بِهِ شَيْئًا.",
-   "latin": "Allāhu, Allāhu Rabbī, lā ushriku bihī shayʾā.",
-   "es": "Allah, Allah es mi Señor; no Le asocio nada en absoluto.",
+   "text": "اللَّهُ، اللَّهُ رَبِّي، لَا أُشْرِكُ بِهِ شَيْئًا.",
+   "latin": "Allāhu Allāhu rabbī lā ushriku bihi shayʾā.",
+   "es": "Allah, Allah es mi Señor, no le asocio absolutamente nada.",
    "ar": "",
    "currentAudio": [
     "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20256.opus"
    ],
-   "sameTextAs": []
+   "sameTextAs": [
+    "azkar_141",
+    "adya_276"
+   ]
   },
   {
    "id": "adya_257",
@@ -8651,14 +8751,19 @@
    "group": "adya_hamm_huzn",
    "groupTitleAr": "أَدْعِيَةُ الْهَمِّ وَالْحَزَنِ",
    "groupTitleEs": "Súplicas para la Ansiedad y la Tristeza",
-   "text": "اللَّهُمَّ رَبَّ السَّمَاوَاتِ السَّبْعِ، وَرَبَّ العَرْشِ العَظِيمِ، رَبَّنَا وَرَبَّ كُلِّ شَيْءٍ، مُنْزِلَ التَّوْرَاةِ وَالإِنْجِيلِ وَالفُرْقَانِ، فَالِقَ الحَبِّ وَالنَّوَى، أَعُوذُ بِكَ مِنْ شَرِّ كُلِّ شَيْءٍ أَنْتَ آخِذٌ بِنَاصِيَتِهِ، أَنْتَ الأَوَّلُ فَلَيْسَ قَبْلَكَ شَيْءٌ، وَأَنْتَ الآخِرُ فَلَيْسَ بَعْدَكَ شَيْءٌ، وَأَنْتَ الظَّاهِرُ فَلَيْسَ فَوْقَكَ شَيْءٌ، وَأَنْتَ البَاطِنُ فَلَيْسَ دُونَكَ شَيْءٌ، اقْضِ عَنَّا الدَّيْنَ وَأَغْنِنَا مِنَ الفَقْرِ.",
-   "latin": "Allāhumma Rabbas-samāwātis-sabʿi, wa Rabbal-ʿarshil-ʿaẓīm, Rabbanā wa Rabba kulli shayʾ, Munzilat-Tawrāti wal-Injīli wal-Furqān, Fāliqal-ḥabbi wan-nawā, aʿūdhu bika min sharri kulli shayʾin Anta ākhidhun bi-nāṣiyatih, Antal-Awwalu falaysa qablaka shayʾ, wa Antal-Ākhiru falaysa baʿdaka shayʾ, wa Antaẓ-Ẓāhiru falaysa fawqaka shayʾ, wa Antal-Bāṭinu falaysa dūnaka shayʾ, iqḍi ʿannad-dayna wa aghninā minal-faqr.",
-   "es": "¡Oh Allah, Señor de los siete cielos y Señor del Trono grandioso, Señor nuestro y Señor de todas las cosas! Revelador de la Torá, el Evangelio y el Criterio. Haces germinar el grano y el hueso del dátil. Me refugio en Ti del mal de toda criatura cuyas riendas Tú sujetas. Tú eres el Primero, y nada hubo antes de Ti; y Tú eres el Último, y nada habrá después de Ti; Tú eres el Manifiesto, y nada está por encima de Ti; y Tú eres el Oculto, y nada está más allá de Ti. Paga nuestras deudas y líbranos de la pobreza.",
+   "text": "اللَّهُمَّ رَبَّ السَّمَوَاتِ السَّبْعِ وَرَبَّ الأَرْضِ، وَرَبَّ الْعَرْشِ الْعَظِيمِ، رَبَّنَا وَرَبَّ كُلِّ شَيْءٍ، فَالِقَ الْحَبِّ وَالنَّوَى، وَمُنْزِلَ التَّوْرَاةِ وَالْإِنْجِيلِ، وَالْفُرْقَانِ، أَعُوذُ بِكَ مِنْ شَرِّ كُلِّ شَيْءٍ أَنْتَ آخِذٌ بِنَاصِيَتِهِ. اللَّهُمَّ أَنْتَ الأَوَّلُ فَلَيْسَ قَبْلَكَ شَيْءٌ، وَأَنْتَ الآخِرُ فَلَيْسَ بَعْدَكَ شَيْءٌ، وَأَنْتَ الظَّاهِرُ فَلَيْسَ فَوْقَكَ شَيْءٌ، وَأَنْتَ الْبَاطِنُ فَلَيْسَ دُونَكَ شَيْءٌ، اقْضِ عَنَّا الدَّيْنَ وَأَغْنِنَا مِنَ الْفَقْرِ.",
+   "latin": "Allāhumma rabba as-samāwāti as-sabʿi wa-rabbal-arḍi wa-rabba al-ʿarshi al-ʿaẓīm, rabbanā wa-rabba kulli shayʾ, fāliqal-ḥabbi wan-nawā, wa-munzila at-tawrāti wal-injīli wal-furqān, aʿūdhu bika min sharri kulli shayʾin anta ākhidhun bi-nāṣiyatih. Allāhumma anta al-awwalu fa-laysa qablaka shayʾ, wa-anta al-ākhiru fa-laysa baʿdaka shayʾ, wa-anta aẓ-ẓāhiru fa-laysa fawqaka shayʾ, wa-anta al-bāṭinu fa-laysa dūnaka shayʾ, iqḍi ʿannā ad-dayna wa-aghninā minal-faqr.",
+   "es": "¡Oh Allah! Señor de los siete cielos, Señor de la Tierra y Señor del Grandioso Trono, Señor nuestro y Señor de todas las cosas, que haces germinar el grano y el hueso, revelador de la Torá, del Evangelio y del Criterio (el Corán). Me refugio en Ti del mal de toda cosa que esté bajo Tu dominio. ¡Oh Allah! Tú eres el Primero y no hay nada antes de Ti; Tú eres el Último y no hay nada después de Ti; Tú eres el Manifiesto y no hay nada por encima de Ti; Tú eres el Oculto y no hay nada más allá de Ti. Salda nuestras deudas y líbranos de la pobreza.",
    "ar": "",
    "currentAudio": [
-    "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20257.opus"
+    "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2059.opus"
    ],
-   "sameTextAs": []
+   "sameTextAs": [
+    "azkar_59",
+    "adya_39",
+    "adya_107",
+    "adya_113"
+   ]
   },
   {
    "id": "adya_258",
@@ -8683,15 +8788,16 @@
    "group": "adya_hamm_huzn",
    "groupTitleAr": "أَدْعِيَةُ الْهَمِّ وَالْحَزَنِ",
    "groupTitleEs": "Súplicas para la Ansiedad y la Tristeza",
-   "text": "اللَّهُمَّ اكْفِنِي بِحَلَالِكَ عَنْ حَرَامِكَ، وَأَغْنِنِي بِفَضْلِكَ عَمَّنْ سِوَاكَ.",
-   "latin": "Allāhummak-finī bi-ḥalālika ʿan ḥarāmik, wa aghninī bi-faḍlika ʿamman siwāk.",
-   "es": "¡Oh Allah! Haz que lo que es lícito me sea suficiente frente a lo ilícito, y enriquéceme con Tu favor para que no tenga necesidad de nadie más que de Ti.",
+   "text": "اللَّهُمَّ اكْفِنِي بِحَلَالِكَ عَنْ حَرَامِكَ وَأَغْنِنِي بِفَضْلِكَ عَمَّنْ سِوَاكَ.",
+   "latin": "Allāhummak-finī bi-ḥalālika ʿan ḥarāmika wa aghninī bi-faḍlika ʿamman siwāk.",
+   "es": "¡Oh Allah! Haz que Tu sustento lícito me sea suficiente frente a lo ilícito, y enriquéceme con Tu favor prescindiendo de cualquier otro fuera de Ti.",
    "ar": "",
    "currentAudio": [
-    "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20259.opus"
+    "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2056.opus"
    ],
    "sameTextAs": [
     "azkar_156",
+    "adya_56",
     "adya_110"
    ]
   },
@@ -8702,14 +8808,16 @@
    "group": "adya_hamm_huzn",
    "groupTitleAr": "أَدْعِيَةُ الْهَمِّ وَالْحَزَنِ",
    "groupTitleEs": "Súplicas para la Ansiedad y la Tristeza",
-   "text": "اللَّهُمَّ مَالِكَ المُلْكِ تُؤْتِي المُلْكَ مَنْ تَشَاءُ، وَتَنْزِعُ المُلْكَ مِمَّنْ تَشَاءُ، وَتُعِزُّ مَنْ تَشَاءُ، وَتُذِلُّ مَنْ تَشَاءُ، بِيَدِكَ الخَيْرُ إِنَّكَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، رَحْمَنَ الدُّنْيَا وَالآخِرَةِ وَرَحِيمَهُمَا، تُعْطِيهِمَا مَنْ تَشَاءُ، وَتَمْنَعُ مِنْهُمَا مَنْ تَشَاءُ، ارْحَمْنِي رَحْمَةً تُغْنِينِي بِهَا عَنْ رَحْمَةِ مَنْ سِوَاكَ.",
-   "latin": "Allāhumma Mālikal-mulki tuʾtil-mulka man tashāʾ, wa tanziʿul-mulka mimman tashāʾ, wa tuʿizzu man tashāʾ, wa tudhillu man tashāʾ, biyadikal-khayru innaka ʿalā kulli shayʾin qadīr. Raḥmānad-dunyā wal-ākhirati wa raḥīmahumā, tuʿṭīhimā man tashāʾ, wa tamnaʿu minhumā man tashāʾ, irḥamnī raḥmatan tughnīnī bihā ʿan raḥmati man siwāk.",
-   "es": "¡Oh Allah, Soberano de toda autoridad! Concedes el poder a quien quieres y se lo retiras a quien quieres; honras a quien quieres y humillas a quien quieres. En Tu mano está todo bien y Tú tienes poder sobre todas las cosas. ¡Misericordioso de esta vida y de la otra, y Compasivo en ambas! Las concedes a quien quieres y se las niegas a quien quieres. Ten misericordia de mí con una misericordia que me haga no necesitar la misericordia de nadie más que la Tuya.",
+   "text": "اللَّهُمَّ مَالِكَ المُلْكِ تُؤْتِي المُلْكَ مَنْ تَشَاءُ، وَتَنْزِعُ المُلْكَ مِمَّنْ تَشَاءُ، وَتُعِزُّ مَنْ تَشَاءُ، وَتُذِلُّ مَنْ تَشَاءُ، بِيَدِكَ الخَيْرُ إِنَّكَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ. رَحْمَنُ الدُّنْيَا وَالآخِرَةِ وَرَحِيمُهُمَا، تُعْطِيهِمَا مَنْ تَشَاءُ، وَتَمْنَعُ مِنْهُمَا مَنْ تَشَاءُ، ارْحَمْنِي رَحْمَةً تُغْنِينِي بِهَا عَنْ رَحْمَةِ مَنْ سِوَاكَ.",
+   "latin": "Allāhumma Mālikal-mulki tuʾtil-mulka man tashāʾ, wa tanziʿul-mulka mimman tashāʾ, wa tuʿizzu man tashāʾ, wa tudhillu man tashāʾ, biyadikal-khayru innaka ʿalā kulli shayʾin qadīr. Raḥmānud-dunyā wal-ākhirati wa raḥīmahumā, tuʿṭīhimā man tashāʾ, wa tamnaʿu minhumā man tashāʾ, irḥamnī raḥmatan tughnīnī bihā ʿan raḥmati man siwāk.",
+   "es": "¡Oh Allah, Dueño de todo el dominio! Concedes el dominio a quien quieres y se lo retiras a quien quieres; honras a quien quieres y humillas a quien quieres. En Tu mano está todo bien. Ciertamente, Tú tienes poder sobre todas las cosas.\n\n¡Oh Misericordioso de este mundo y del Más Allá, y Compasivo con ambos! Concedes sus bienes a quien quieres y se los niegas a quien quieres. Ten misericordia de mí con una misericordia que me haga prescindir de la misericordia de cualquiera fuera de Ti.",
    "ar": "",
    "currentAudio": [
-    "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20260.opus"
+    "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20111.opus"
    ],
-   "sameTextAs": []
+   "sameTextAs": [
+    "adya_111"
+   ]
   },
   {
    "id": "adya_261",
@@ -8918,6 +9026,7 @@
     "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20251.opus"
    ],
    "sameTextAs": [
+    "azkar_136",
     "adya_251"
    ]
   },
@@ -8965,14 +9074,17 @@
    "group": "adya_karb_shidda",
    "groupTitleAr": "أَدْعِيَةُ الْكَرْبِ وَالشِّدَّةِ",
    "groupTitleEs": "Súplicas para la Angustia y la Dificultad",
-   "text": "اللَّهُ اللَّهُ رَبِّي، لَا أُشْرِكُ بِهِ شَيْئًا.",
-   "latin": "Allāhu Allāhu Rabbī, lā ushriku bihī shayʾan.",
-   "es": "Allah, Allah es mi Señor; no Le asocio nada.",
+   "text": "اللَّهُ، اللَّهُ رَبِّي، لَا أُشْرِكُ بِهِ شَيْئًا.",
+   "latin": "Allāhu Allāhu rabbī lā ushriku bihi shayʾā.",
+   "es": "Allah, Allah es mi Señor, no le asocio absolutamente nada.",
    "ar": "",
    "currentAudio": [
     "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20256.opus"
    ],
-   "sameTextAs": []
+   "sameTextAs": [
+    "azkar_141",
+    "adya_256"
+   ]
   },
   {
    "id": "adya_277",
@@ -10750,14 +10862,16 @@
    "group": "ruqyah_shariyah_healing",
    "groupTitleAr": "الرُّقْيَةُ الشَّرْعِيَّةُ لِلشِّفَاءِ",
    "groupTitleEs": "Ruqyah Shariyah para la Curación",
-   "text": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ\n﴿قُلۡ هُوَ ٱللَّهُ أَحَدٌ ١ ٱللَّهُ ٱلصَّمَدُ لَمۡ يَلِدۡ وَلَمۡ يُولَدۡ ٣ وَلَمۡ يَكُن لَّهُۥ كُفُوًا أَحَدُۢ ٤﴾",
-   "latin": "Bismillāhir-Raḥmānir-Raḥīm. Qul Huwallāhu Aḥad. Allāhuṣ-Ṣamad. Lam yalid wa lam yūlad. Wa lam yakun lahū kufuwan aḥad.",
-   "es": "En el nombre de Allah, el Compasivo, el Misericordioso. Di: «Él es Allah, Uno. Allah, el Absoluto. No ha engendrado ni ha sido engendrado. Y no hay nada ni nadie que sea semejante a Él».",
+   "text": "بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ\n﴿قُلۡ هُوَ ٱللَّهُ أَحَدٌ ١ ٱللَّهُ ٱلصَّمَدُ ٢ لَمۡ يَلِدۡ وَلَمۡ يُولَدۡ ٣ وَلَمۡ يَكُن لَّهُۥ كُفُوًا أَحَدُۢ ٤﴾",
+   "latin": "Bismillāhir-raḥmānir-raḥīm. Qul huwal-lāhu aḥad. Allāhuṣ-ṣamad. Lam yalid wa lam yūlad. Wa lam yakul-lahū kufuwan aḥad.",
+   "es": "En el nombre de Allah, el Compasivo, el Misericordioso. Di: «Él es Allah, Uno. Allah es el Absoluto. No engendró ni fue engendrado. Y no hay nada ni nadie que sea semejante a Él». (Sura Al-Ikhlas)",
    "ar": "",
    "currentAudio": [
     "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q112.opus"
    ],
    "sameTextAs": [
+    "azkar_2",
+    "azkar_26",
     "ruqyah_26",
     "ruqyah_46"
    ]
@@ -10769,14 +10883,16 @@
    "group": "ruqyah_shariyah_healing",
    "groupTitleAr": "الرُّقْيَةُ الشَّرْعِيَّةُ لِلشِّفَاءِ",
    "groupTitleEs": "Ruqyah Shariyah para la Curación",
-   "text": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ\n﴿قُلۡ أَعُوذُ بِرَبِّ ٱلۡفَلَقِ مِن شَرِّ مَا خَلَقَ وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ ٣ وَمِن شَرِّ ٱلنَّفَّٰثَٰتِ فِي ٱلۡعُقَدِ وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ ٥﴾",
-   "latin": "Bismillāhir-Raḥmānir-Raḥīm. Qul aʿūdhu bi-Rabbil-falaq. Min sharri mā khalaq. Wa min sharri ghāsiqin idhā waqab. Wa min sharrin-naffāthāti fīl-ʿuqad. Wa min sharri ḥāsidin idhā ḥasad.",
-   "es": "En el nombre de Allah, el Compasivo, el Misericordioso. Di: «Me refugio en el Señor del amanecer, de todo el mal que existe en lo que Él creó, del mal de la oscuridad de la noche cuando se extiende, del mal de las [hechiceras] sopladoras de nudos, y del mal del envidioso cuando envidia».",
+   "text": "بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ\n﴿قُلۡ أَعُوذُ بِرَبِّ ٱلۡفَلَقِ ١ مِن شَرِّ مَا خَلَقَ ٢ وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ ٣ وَمِن شَرِّ ٱلنَّفَّٰثَٰتِ فِي ٱلۡعُقَدِ ٤ وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ ٥﴾",
+   "latin": "Bismillāhir-raḥmānir-raḥīm. Qul aʿūdhu bi-rabbil-falaq. Min sharri mā khalaq. Wa min sharri ghāsiqin idhā waqab. Wa min sharrin-naffāthāti fil-ʿuqad. Wa min sharri ḥāsidin idhā ḥasad.",
+   "es": "En el nombre de Allah, el Compasivo, el Misericordioso. Di: «Me refugio en el Señor del amanecer, de todo el mal que existe en lo que Él creó, del mal de la oscuridad de la noche cuando se extiende, del mal de las [hechiceras] sopladoras de nudos, y del mal del envidioso cuando envidia». (Sura Al-Falaq)",
    "ar": "",
    "currentAudio": [
     "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q113.opus"
    ],
    "sameTextAs": [
+    "azkar_3",
+    "azkar_27",
     "ruqyah_27",
     "ruqyah_47"
    ]
@@ -10832,7 +10948,9 @@
    "currentAudio": [
     "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya9.opus"
    ],
-   "sameTextAs": []
+   "sameTextAs": [
+    "ruqyah_33"
+   ]
   },
   {
    "id": "ruqyah_10",
@@ -10958,6 +11076,7 @@
     "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya16.opus"
    ],
    "sameTextAs": [
+    "azkar_199",
     "ruqyah_36"
    ]
   },
@@ -11139,14 +11258,16 @@
    "group": "ruqyah_shariyah_complete_healing",
    "groupTitleAr": "الرُّقْيَةُ الشَّرْعِيَّةُ لِعِلَاجِ السِّحْرِ وَالْمَسِّ وَالْعَيْنِ وَالْحَسَدِ",
    "groupTitleEs": "Ruqyah Shariyah Completa para el Tratamiento de la Brujería, la Posesión, el Mal de Ojo y la Envidia",
-   "text": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ\n﴿قُلۡ هُوَ ٱللَّهُ أَحَدٌ ١ ٱللَّهُ ٱلصَّمَدُ لَمۡ يَلِدۡ وَلَمۡ يُولَدۡ ٣ وَلَمۡ يَكُن لَّهُۥ كُفُوًا أَحَدُۢ ٤﴾",
-   "latin": "Bismillāhir-Raḥmānir-Raḥīm\nQul Huwallāhu Aḥad (1). Allāhuṣ-Ṣamad (2). Lam yalid wa lam yūlad (3). Wa lam yakun lahū kufuwan aḥad (4).",
-   "es": "En el nombre de Allah, el Compasivo, el Misericordioso\nDi: «Él es Allah, Uno. Allah, el Absoluto [a Quien todos necesitan y Él no necesita de nadie]. No engendró ni fue engendrado. Y no hay nada ni nadie que sea semejante a Él».",
+   "text": "بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ\n﴿قُلۡ هُوَ ٱللَّهُ أَحَدٌ ١ ٱللَّهُ ٱلصَّمَدُ ٢ لَمۡ يَلِدۡ وَلَمۡ يُولَدۡ ٣ وَلَمۡ يَكُن لَّهُۥ كُفُوًا أَحَدُۢ ٤﴾",
+   "latin": "Bismillāhir-raḥmānir-raḥīm. Qul huwal-lāhu aḥad. Allāhuṣ-ṣamad. Lam yalid wa lam yūlad. Wa lam yakul-lahū kufuwan aḥad.",
+   "es": "En el nombre de Allah, el Compasivo, el Misericordioso. Di: «Él es Allah, Uno. Allah es el Absoluto. No engendró ni fue engendrado. Y no hay nada ni nadie que sea semejante a Él». (Sura Al-Ikhlas)",
    "ar": "",
    "currentAudio": [
     "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q112.opus"
    ],
    "sameTextAs": [
+    "azkar_2",
+    "azkar_26",
     "ruqyah_5",
     "ruqyah_46"
    ]
@@ -11158,14 +11279,16 @@
    "group": "ruqyah_shariyah_complete_healing",
    "groupTitleAr": "الرُّقْيَةُ الشَّرْعِيَّةُ لِعِلَاجِ السِّحْرِ وَالْمَسِّ وَالْعَيْنِ وَالْحَسَدِ",
    "groupTitleEs": "Ruqyah Shariyah Completa para el Tratamiento de la Brujería, la Posesión, el Mal de Ojo y la Envidia",
-   "text": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ\n﴿قُلۡ أَعُوذُ بِرَبِّ ٱلۡفَلَقِ مِن شَرِّ مَا خَلَقَ وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ ٣ وَمِن شَرِّ ٱلنَّفَّٰثَٰتِ فِي ٱلۡعُقَدِ وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ ٥﴾",
-   "latin": "Bismillāhir-Raḥmānir-Raḥīm\nQul aʿūdhu bi-Rabbil-falaq (1). Min sharri mā khalaq (2). Wa min sharri ghāsiqin idhā waqab (3). Wa min sharrin-naffāthāti fīl-ʿuqad (4). Wa min sharri ḥāsidin idhā ḥasad (5).",
-   "es": "En el nombre de Allah, el Compasivo, el Misericordioso\nDi: «Me refugio en el Señor del alba, del mal de lo que ha creado, del mal de la oscuridad cuando se extiende, del mal de quienes soplan sobre los nudos [practicando hechicería] y del mal del envidioso cuando envidia».",
+   "text": "بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ\n﴿قُلۡ أَعُوذُ بِرَبِّ ٱلۡفَلَقِ ١ مِن شَرِّ مَا خَلَقَ ٢ وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ ٣ وَمِن شَرِّ ٱلنَّفَّٰثَٰتِ فِي ٱلۡعُقَدِ ٤ وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ ٥﴾",
+   "latin": "Bismillāhir-raḥmānir-raḥīm. Qul aʿūdhu bi-rabbil-falaq. Min sharri mā khalaq. Wa min sharri ghāsiqin idhā waqab. Wa min sharrin-naffāthāti fil-ʿuqad. Wa min sharri ḥāsidin idhā ḥasad.",
+   "es": "En el nombre de Allah, el Compasivo, el Misericordioso. Di: «Me refugio en el Señor del amanecer, de todo el mal que existe en lo que Él creó, del mal de la oscuridad de la noche cuando se extiende, del mal de las [hechiceras] sopladoras de nudos, y del mal del envidioso cuando envidia». (Sura Al-Falaq)",
    "ar": "",
    "currentAudio": [
     "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q113.opus"
    ],
    "sameTextAs": [
+    "azkar_3",
+    "azkar_27",
     "ruqyah_6",
     "ruqyah_47"
    ]
@@ -11270,14 +11393,16 @@
    "group": "ruqyah_shariyah_complete_healing",
    "groupTitleAr": "الرُّقْيَةُ الشَّرْعِيَّةُ لِعِلَاجِ السِّحْرِ وَالْمَسِّ وَالْعَيْنِ وَالْحَسَدِ",
    "groupTitleEs": "Ruqyah Shariyah Completa para el Tratamiento de la Brujería, la Posesión, el Mal de Ojo y la Envidia",
-   "text": "بِسْمِ اللَّهِ أَرْقِيكَ، مِنْ كُلِّ شَيْءٍ يُؤْذِيكَ، مِنْ شَرِّ كُلِّ نَفْسٍ، أَوْ عَيْنِ حَاسِدٍ، اللَّهُ يَشْفِيكَ بِسْمِ اللَّهِ أَرْقِيكَ",
-   "latin": "Bismillāhi arqīk, min kulli shayʾin yuʾdhīk, min sharri kulli nafsin, aw ʿayni ḥāsid, Allāhu yashfīk bismillāhi arqīk.",
-   "es": "En el nombre de Allah te hago la ruqyah, contra todo lo que te perjudica, del mal de cada alma o de los ojos del envidioso. Que Allah te cure; en el nombre de Allah te hago la ruqyah.",
+   "text": "بِسْمِ اللَّهِ أَرْقِيكَ، مِنْ كُلِّ شَيْءٍ يُؤْذِيكَ، مِنْ شَرِّ كُلِّ نَفْسٍ أَوْ عَيْنِ حَاسِدٍ، اللَّهُ يَشْفِيكَ، بِسْمِ اللَّهِ أَرْقِيكَ",
+   "latin": "Bismillāhi arqīk, min kulli shayʾin yuʾdhīk, min sharri kulli nafsin aw ʿayni ḥāsid, Allāhu yashfīk, bismillāhi arqīk.",
+   "es": "En el nombre de Allah te hago la ruqyah, contra todo lo que te perjudique, del mal de toda alma o del ojo de un envidioso, Allah te curará; en el nombre de Allah te hago la ruqyah.",
    "ar": "",
    "currentAudio": [
     "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya9.opus"
    ],
-   "sameTextAs": []
+   "sameTextAs": [
+    "ruqyah_9"
+   ]
   },
   {
    "id": "ruqyah_34",
@@ -11331,6 +11456,7 @@
     "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya16.opus"
    ],
    "sameTextAs": [
+    "azkar_199",
     "ruqyah_16"
    ]
   },
@@ -11512,14 +11638,16 @@
    "group": "ruqyah_bayt",
    "groupTitleAr": "رُقْيَةُ الْبَيْتِ",
    "groupTitleEs": "Ruqya de la casa",
-   "text": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ\n﴿قُلۡ هُوَ ٱللَّهُ أَحَدٌ ١ ٱللَّهُ ٱلصَّمَدُ لَمۡ يَلِدۡ وَلَمۡ يُولَدۡ ٣ وَلَمۡ يَكُن لَّهُۥ كُفُوًا أَحَدُۢ ٤﴾",
-   "latin": "Bismillāhir-Raḥmānir-Raḥīm\nQul Huwallāhu Aḥad (1). Allāhuṣ-Ṣamad (2). Lam yalid wa lam yūlad (3). Wa lam yakun lahū kufuwan aḥad (4).",
-   "es": "En el nombre de Allah, el Compasivo, el Misericordioso\nDi: «Él es Allah, Uno. Allah, el Absoluto [a Quien todos necesitan y Él no necesita de nadie]. No engendró ni fue engendrado. Y no hay nada ni nadie que sea semejante a Él».",
+   "text": "بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ\n﴿قُلۡ هُوَ ٱللَّهُ أَحَدٌ ١ ٱللَّهُ ٱلصَّمَدُ ٢ لَمۡ يَلِدۡ وَلَمۡ يُولَدۡ ٣ وَلَمۡ يَكُن لَّهُۥ كُفُوًا أَحَدُۢ ٤﴾",
+   "latin": "Bismillāhir-raḥmānir-raḥīm. Qul huwal-lāhu aḥad. Allāhuṣ-ṣamad. Lam yalid wa lam yūlad. Wa lam yakul-lahū kufuwan aḥad.",
+   "es": "En el nombre de Allah, el Compasivo, el Misericordioso. Di: «Él es Allah, Uno. Allah es el Absoluto. No engendró ni fue engendrado. Y no hay nada ni nadie que sea semejante a Él». (Sura Al-Ikhlas)",
    "ar": "",
    "currentAudio": [
     "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q112.opus"
    ],
    "sameTextAs": [
+    "azkar_2",
+    "azkar_26",
     "ruqyah_5",
     "ruqyah_26"
    ]
@@ -11531,14 +11659,16 @@
    "group": "ruqyah_bayt",
    "groupTitleAr": "رُقْيَةُ الْبَيْتِ",
    "groupTitleEs": "Ruqya de la casa",
-   "text": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ\n﴿قُلۡ أَعُوذُ بِرَبِّ ٱلۡفَلَقِ مِن شَرِّ مَا خَلَقَ وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ ٣ وَمِن شَرِّ ٱلنَّفَّٰثَٰتِ فِي ٱلۡعُقَدِ وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ ٥﴾",
-   "latin": "Bismillāhir-Raḥmānir-Raḥīm\nQul aʿūdhu bi-Rabbil-falaq (1). Min sharri mā khalaq (2). Wa min sharri ghāsiqin idhā waqab (3). Wa min sharrin-naffāthāti fīl-ʿuqad (4). Wa min sharri ḥāsidin idhā ḥasad (5).",
-   "es": "En el nombre de Allah, el Compasivo, el Misericordioso\nDi: «Me refugio en el Señor del alba, del mal de lo que ha creado, del mal de la oscuridad cuando se extiende, del mal de quienes soplan sobre los nudos [practicando hechicería] y del mal del envidioso cuando envidia».",
+   "text": "بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ\n﴿قُلۡ أَعُوذُ بِرَبِّ ٱلۡفَلَقِ ١ مِن شَرِّ مَا خَلَقَ ٢ وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ ٣ وَمِن شَرِّ ٱلنَّفَّٰثَٰتِ فِي ٱلۡعُقَدِ ٤ وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ ٥﴾",
+   "latin": "Bismillāhir-raḥmānir-raḥīm. Qul aʿūdhu bi-rabbil-falaq. Min sharri mā khalaq. Wa min sharri ghāsiqin idhā waqab. Wa min sharrin-naffāthāti fil-ʿuqad. Wa min sharri ḥāsidin idhā ḥasad.",
+   "es": "En el nombre de Allah, el Compasivo, el Misericordioso. Di: «Me refugio en el Señor del amanecer, de todo el mal que existe en lo que Él creó, del mal de la oscuridad de la noche cuando se extiende, del mal de las [hechiceras] sopladoras de nudos, y del mal del envidioso cuando envidia». (Sura Al-Falaq)",
    "ar": "",
    "currentAudio": [
     "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q113.opus"
    ],
    "sameTextAs": [
+    "azkar_3",
+    "azkar_27",
     "ruqyah_6",
     "ruqyah_27"
    ]
@@ -11632,7 +11762,9 @@
    "currentAudio": [
     "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya52.opus"
    ],
-   "sameTextAs": []
+   "sameTextAs": [
+    "azkar_164"
+   ]
   },
   {
    "id": "munajat_1",
